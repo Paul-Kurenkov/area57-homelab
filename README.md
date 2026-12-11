@@ -18,7 +18,7 @@
 | **london** | `192.168.15.220` | Debian 13 | **Мониторинг и HA**: Prometheus, Grafana, HAProxy, Bind9/Unbound (DNS), CA |
 | **berlin** | `192.168.15.221` | Astra Linux 1.7 | **Резервный узел**: HAProxy (backup), Rsyslog (TLS), SNMP daemon, Nginx |
 | **tokyo** | `192.168.15.222` | Astra Linux 1.8 | **База данных и веб**: MariaDB Primary, Nginx, Flask |
-| **rome** | `192.168.15.223` | Debian 13 | **Реплика БД**: MariaDB Replica, Nginx, Flask (режим киоска) |
+| **rome** | `192.168.15.223` | Debian 13 | **Реплика БД**: MariaDB Replica, Nginx, Flask. Также настроен режим "киоска" (автозапуск браузера с сайтом)|
 | **dublin** | `192.168.15.224` | Debian 13 | **Файловый сервер**: Samba (SMB) |
 | **denver** | `192.168.15.225` | Astra Linux | **ARM-сервер**: (дополнительные сервисы) |
 | **paris** | `192.168.15.226` | Debian 13 | **Тестовый узел**: (эксперименты) |
